@@ -5,12 +5,12 @@ This tool creates a single sided mesh that is equidistant between both the inner
 The new single sided mesh will be named: [original name]_SIM.
 It will also give you the calculated width of the object (given as a null object parented beneath the created object.) 
 
-![](https://github.com/reidBvfx/advPythonCourse/blob/main/5_app/NullDistance.jpg)
+![](https://github.com/reidBvfx/advPythonCourse/blob/main/5_app/images/NullDistance.jpg)
 
 Using Maya’s cloth sim works best with a single sided mesh, but the model you are using is double sided.
 A double sided mesh can be divided into the inner faces, outer faces, and edge faces.
  
-![](https://github.com/reidBvfx/advPythonCourse/blob/main/5_app/innerOuterGeo.jpg)
+![](https://github.com/reidBvfx/advPythonCourse/blob/main/5_app/images/innerOuterGeo.jpg)
 
 To use this tool. 
 Load in your desired mesh.
